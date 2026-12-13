@@ -1,0 +1,9 @@
+langgraph>=1,<2
+openai>=2,<3
+fastapi>=0.115,<1
+uvicorn>=0.32,<1
+streamlit>=1.45,<2
+openpyxl>=3.1,<4
+python-docx>=1.1,<2
+pypdf>=5,<7
+httpx>=0.28,<1
